@@ -1,3 +1,4 @@
+settings.md
 intro.md
 acknowledgments.md
 1.md
