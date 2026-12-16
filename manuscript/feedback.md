@@ -6,4 +6,4 @@ If this resource was helpful, please consider _leaving a brief review_. Reviews 
 
 Thank you!
 
-T> By the way, you can continue learning about minimal HTML in [_Upgrade Your HTML II_](https://meiert.com/blog/upgrade-your-html-2/) (including a foreword by Manuel Matuzović)!
+A> By the way, you can continue learning about minimal HTML in [_Upgrade Your HTML II_](https://meiert.com/blog/upgrade-your-html-2/) (including a foreword by Manuel Matuzović)!
